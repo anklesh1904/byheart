@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #2B2B2B;
+  background: #FDFBF8;
+}
+
+body {
+  @apply bg-ivory font-body text-body antialiased;
+  background-image: radial-gradient(circle at 20% 20%, rgba(200,162,76,0.12), transparent 38%), radial-gradient(circle at 80% 0%, rgba(107,79,59,0.09), transparent 32%), linear-gradient(160deg, #FDFBF8 0%, #FAF6F0 40%, #FDFBF8 100%);
+}
+
+.dark body {
+  @apply bg-ink text-secondary;
+  background-image: radial-gradient(circle at 20% 20%, rgba(200,162,76,0.18), transparent 36%), linear-gradient(155deg, #171717 0%, #1f1f1f 45%, #171717 100%);
+}
+
+.luxury-card {
+  @apply rounded-3xl border border-white/60 bg-white/70 shadow-luxury backdrop-blur-xl dark:border-white/10 dark:bg-white/5;
+}
+
+.premium-btn {
+  @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#c8a24c, #6b4f3b);
+  border-radius: 999px;
+}
